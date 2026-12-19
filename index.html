@@ -3,464 +3,592 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Santhosh</title>
-<meta name="description" content="Santhosh, 20, IIIT Ranchi CSE class of 2026. Product builder behind Reply48, SpecLens and MetricLens. Founder's Office experience, campus leadership, open to Product, APM, Founder's Office, Operations and Growth roles in Bengaluru.">
-<meta property="og:title" content="Santhosh">
-<meta property="og:description" content="I build things, put them in front of people, and fix what breaks.  Reply48, SpecLens, MetricLens and more.">
+<title>Santhosh — Product Spec</title>
+<meta name="description" content="Santhosh, 20, IIIT Ranchi CSE 2026, Bengaluru. A product person, documented like a product: problem, evidence, shipped work, principles, changelog, roadmap. Builder of Reply48, SpecLens and MetricLens.">
+<meta property="og:title" content="Santhosh — Product Spec">
+<meta property="og:description" content="I build things, put them in front of people, and fix what breaks.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="photo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%238b5cf6'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231e5c46'/%3E%3Ctext x='50' y='70' font-size='56' font-family='Georgia' fill='%23f7f4ee' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#08080c;--bg2:#0d0d14;--card:#12121b;--card2:#171724;--line:#23232f;
-  --text:#f4f4f8;--muted:#a7a7b8;--dim:#7c7c8e;
-  --violet:#8b5cf6;--violet2:#c084fc;--amber:#fbbf24;--mint:#34d399;
-  --grad:linear-gradient(92deg,#c084fc 0%,#8b5cf6 45%,#fbbf24 110%);
-  --radius:18px;--max:1180px;
+  --paper:#f7f4ee;--paper2:#f1ece1;--card:#fffdf8;--line:#ddd5c3;--line2:#cbc2ab;
+  --ink:#1d1c17;--gray:#66635a;--dim:#8a877c;
+  --green:#1e5c46;--green-t:#e9f1ea;--clay:#b4552d;--clay-t:#faf0e8;
+  --serif:Fraunces,Georgia,serif;--sans:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--hand:Caveat,cursive;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-::selection{background:var(--violet);color:#fff}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(circle,#e4ddcb 1px,transparent 1px);background-size:26px 26px}
+::selection{background:var(--green);color:var(--paper)}
 a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:
-  radial-gradient(700px 420px at 85% -5%,rgba(139,92,246,.22),transparent 65%),
-  radial-gradient(600px 400px at -10% 30%,rgba(251,191,36,.07),transparent 65%),
-  radial-gradient(800px 500px at 50% 115%,rgba(139,92,246,.12),transparent 65%)}
-main,nav,footer{position:relative;z-index:1}
-/* Nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(8,8,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.navin{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:800;letter-spacing:-.02em;font-size:18px}
-.brand span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14.5px;font-weight:500}
-.navlinks a:hover{color:#fff}
-.hire{background:var(--grad);color:#0b0b10;font-weight:800;padding:9px 18px;border-radius:999px;font-size:14px;white-space:nowrap}
-.hire:hover{filter:brightness(1.1)}
-/* Hero */
-.hero{padding:84px 0 64px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--violet2);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid #3b2a63;background:rgba(139,92,246,.1);padding:7px 14px;border-radius:999px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
-h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:850;margin:24px 0 8px}
-h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.name-line{font-size:clamp(19px,2.4vw,24px);font-weight:700;color:#fff;margin-bottom:16px}
-.lead{font-size:18.5px;color:var(--muted);max-width:640px}
-.lead strong{color:var(--text)}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border:1px solid #34344a;border-radius:12px;font-weight:650;font-size:15px;background:rgba(255,255,255,.02);transition:transform .15s,border-color .15s,background .15s}
-.btn:hover{transform:translateY(-2px);border-color:var(--violet)}
-.btn.primary{background:var(--grad);border-color:transparent;color:#0b0b10;font-weight:800}
-.btn.primary:hover{filter:brightness(1.1)}
-.hero-meta{margin-top:26px;color:var(--dim);font-size:14px}
-.hero-meta b{color:var(--muted)}
-.photo-card{position:relative;justify-self:center;width:min(360px,100%)}
-.photo-card::before{content:"";position:absolute;inset:-14px;border-radius:30px;background:var(--grad);opacity:.55;filter:blur(26px);z-index:-1}
-.photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;border:1px solid #33334a;display:block}
-.photo-badge{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(10,10,16,.85);backdrop-filter:blur(10px);border:1px solid #33334a;border-radius:14px;padding:12px 16px;font-size:13.5px}
-.photo-badge b{display:block;font-size:15px}
-.photo-badge span{color:var(--muted)}
-/* Numbers */
-.numbers{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.015)}
-.num-grid{display:grid;grid-template-columns:repeat(6,1fr)}
-.num{padding:30px 18px;text-align:center;border-left:1px solid var(--line)}
-.num:first-child{border-left:none}
-.num b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:850;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.num span{color:var(--muted);font-size:13px;line-height:1.45;display:block;margin-top:4px}
-/* Sections */
-section{padding:84px 0 8px}
-.kicker{color:var(--violet2);font-size:12.5px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}
-h2{font-size:clamp(32px,4.4vw,46px);letter-spacing:-.03em;line-height:1.1;font-weight:830;margin:10px 0 12px}
-.sub{color:var(--muted);font-size:17px;max-width:720px}
-/* Pros */
-.pros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
-.pro{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .18s,border-color .18s}
-.pro:hover{transform:translateY(-4px);border-color:#4c3a7d}
-.pro .ico{font-size:26px;margin-bottom:12px}
-.pro h3{font-size:19px;letter-spacing:-.01em;margin-bottom:7px}
-.pro p{color:var(--muted);font-size:15px}
-/* Projects */
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
-.card:hover{transform:translateY(-4px);border-color:#4c3a7d}
-.card.featured{grid-column:1/-1;background:linear-gradient(120deg,#1b1230,#12121b 55%,#1d1708);border-color:#4c3a7d;padding:38px}
-.tag{align-self:flex-start;color:var(--violet2);border:1px solid #4c3a7d;background:rgba(139,92,246,.1);border-radius:999px;padding:4px 12px;font-size:11.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
-.tag.amber{color:var(--amber);border-color:#6b5518;background:rgba(251,191,36,.08)}
-.card h3{font-size:clamp(23px,2.6vw,30px);letter-spacing:-.02em;margin:14px 0 9px}
-.card.featured h3{font-size:clamp(30px,4vw,42px)}
-.card p{color:var(--muted);font-size:15.5px;max-width:760px}
-.card p strong{color:var(--text)}
-.promise{margin-top:16px;font-size:17px;font-weight:750}
-.promise span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.pill{background:#1a1a28;border:1px solid #2b2b3d;padding:5px 11px;border-radius:8px;font-size:12.5px;color:#c9c9da;font-weight:550}
-.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:22px}
-.row .btn{padding:10px 17px;font-size:14px}
-.thumb{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:20px;border:1px solid var(--line)}
-/* Experience / leadership */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
-.wide{margin-top:38px}
-.role-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
-.role-head h3{font-size:24px;letter-spacing:-.02em}
-.when{color:var(--amber);font-weight:700;font-size:14px;white-space:nowrap}
-.org{color:var(--violet2);font-weight:700;margin:2px 0 12px}
-ul.ticks{list-style:none;margin-top:8px}
-ul.ticks li{color:var(--muted);font-size:15.5px;padding:7px 0 7px 28px;position:relative}
-ul.ticks li::before{content:"✓";position:absolute;left:2px;color:var(--mint);font-weight:800}
-ul.ticks strong{color:var(--text)}
-/* Stack + certs */
-.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
-.stack-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.stack-card h3{font-size:16px;margin-bottom:6px}
-.certs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
-.cert{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.cert .badge{flex:none;width:46px;height:46px;border-radius:13px;background:rgba(139,92,246,.14);border:1px solid #4c3a7d;display:grid;place-items:center;font-size:21px}
-.cert h3{font-size:16.5px;line-height:1.35}
-.cert p{color:var(--muted);font-size:14px;margin-top:3px}
-/* CTA */
-.cta{margin:84px 0 0;background:linear-gradient(120deg,#1b1230,#12121b 55%,#1d1708);border:1px solid #4c3a7d;border-radius:26px;padding:clamp(36px,6vw,64px);text-align:center}
-.cta h2{margin-top:12px}
-.cta .sub{margin:0 auto}
-.cta .actions{justify-content:center}
-footer{border-top:1px solid var(--line);margin-top:84px;padding:32px 0 40px;color:var(--dim);font-size:14px}
-.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.foot a{color:var(--muted);font-weight:600}
-.foot a:hover{color:#fff}
-/* Reveal */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.dot{animation:none}}
-@media(max-width:980px){
-  .hero-grid{grid-template-columns:1fr;gap:44px}
-  .photo-card{justify-self:start;width:min(320px,100%)}
-  .num-grid{grid-template-columns:repeat(3,1fr)}
-  .num:nth-child(4){border-left:none}
-  .num{border-top:1px solid var(--line)}
-  .num:nth-child(-n+3){border-top:none}
-  .pros,.stack-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:720px){
-  .navlinks{display:none}
-  .hero{padding:56px 0 48px}
-  section{padding:64px 0 4px}
-  .projects,.split,.certs,.pros,.stack-grid{grid-template-columns:1fr}
-  .num-grid{grid-template-columns:1fr 1fr}
-  .num{border-left:none;border-top:1px solid var(--line);padding:22px 12px}
-  .num:nth-child(-n+2){border-top:none}
-  .card,.card.featured{padding:24px}
-}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+.mono{font-family:var(--mono)}
+.note{font-family:var(--hand);color:var(--clay);font-size:21px;line-height:1.15;transform:rotate(-2deg);display:inline-block}
 
-/* Paper theme, 2026-12-19 iteration */
-:root{--bg:#f7f4ee;--bg2:#f1ece2;--card:#fffdf8;--card2:#fffdf8;--line:#e2dbcc;
---text:#1d1c17;--muted:#66635a;--dim:#8a877c;--violet:#1e5c46;--violet2:#1e5c46;
---amber:#b4552d;--mint:#1e5c46;--grad:linear-gradient(92deg,#1e5c46,#1e5c46);--radius:14px}
-body{background:var(--bg);color:var(--text);font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:400}
-.glow{display:none}
-::selection{background:#1e5c46;color:#f7f4ee}
-nav{background:rgba(247,244,238,.88);border-bottom:1px solid var(--line)}
-.brand{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;letter-spacing:0}
-.brand span{color:#b4552d;background:none;-webkit-text-fill-color:#b4552d}
-.navlinks{color:var(--muted);font-weight:500}.navlinks a:hover{color:var(--text)}
-.hire{background:#1d1c17;color:#f7f4ee;font-weight:600}.hire:hover{background:#1e5c46;filter:none}
-.eyebrow{color:#1e5c46;border:1px solid #c9d8cf;background:#eef3ee;font-weight:600;letter-spacing:.12em}
-.dot{background:#1e5c46;box-shadow:none;animation:none}
-h1,h2{font-family:Fraunces,Georgia,serif;font-weight:560;letter-spacing:-.015em}
-h1{font-size:clamp(40px,5.6vw,66px);line-height:1.08}
-h1 .grad{color:#1e5c46;background:none;-webkit-text-fill-color:#1e5c46}
-.name-line{font-weight:600;color:var(--text);font-size:clamp(17px,2vw,20px)}
-.lead{color:var(--muted);font-size:17.5px}.lead strong{color:var(--text)}
-.btn{border:1px solid #cfc8b6;background:transparent;font-weight:550;color:var(--text)}
-.btn:hover{border-color:#1e5c46;transform:none;background:#fffdf8}
-.btn.primary{background:#1e5c46;color:#f7f4ee;font-weight:600}.btn.primary:hover{background:#174a38;filter:none}
-.hero-meta{color:var(--dim)}.hero-meta b{color:var(--muted);font-weight:550}
-.photo-card::before{display:none}
-.photo{border:1px solid var(--line);border-radius:16px;filter:saturate(.92)}
-.photo-badge{background:rgba(255,253,248,.92);border:1px solid var(--line);color:var(--text)}
-.photo-badge span{color:var(--muted)}
-.numbers{background:transparent}
-.num b{font-family:Fraunces,Georgia,serif;font-weight:560;color:var(--text);background:none;-webkit-text-fill-color:var(--text)}
-.num span{color:var(--dim)}
-.kicker{color:#b4552d;font-weight:600;letter-spacing:.14em}
-.sub{color:var(--muted)}
-.pro,.card,.stack-card,.cert{background:var(--card);border:1px solid var(--line);box-shadow:none}
-.pro:hover,.card:hover{transform:none;border-color:#b9c8bd}
-.pro h3,.card h3,.role-head h3{font-family:Fraunces,Georgia,serif;font-weight:580;letter-spacing:-.01em}
-.pro p,.card p{color:var(--muted)}.card p strong{color:var(--text)}
-.card.featured{background:#eef3ee;border-color:#c9d8cf}
-.tag{color:#1e5c46;border:1px solid #c9d8cf;background:#eef3ee;font-weight:600}
-.tag.amber{color:#b4552d;border-color:#e3c9b8;background:#faf0e8}
-.promise{font-family:Fraunces,Georgia,serif;font-weight:560}
-.promise span{color:#1e5c46;background:none;-webkit-text-fill-color:#1e5c46}
-.pill{background:#f1ece2;border:1px solid var(--line);color:#55534b;font-weight:500}
-.when{color:#b4552d;font-weight:600}
-.org{color:#1e5c46;font-weight:600}
-ul.ticks li{color:var(--muted)}ul.ticks li::before{color:#1e5c46;content:"–";font-weight:600}
-ul.ticks strong{color:var(--text)}
-.cert .badge{background:#eef3ee;border:1px solid #c9d8cf}
-.cta{background:#1d1c17;border:none;color:#f7f4ee}
-.cta .sub{color:#b8b5aa}.cta .kicker{color:#d8a583}
-.cta .btn{border-color:#4a493f;color:#f7f4ee}.cta .btn.primary{background:#f7f4ee;color:#1d1c17}
-.cta .btn:hover{background:#2a2922}.cta .btn.primary:hover{background:#fff}
-footer{color:var(--dim)}.foot a{color:var(--muted)}.foot a:hover{color:var(--text)}
-a:focus-visible,button:focus-visible{outline:2px solid #1e5c46}
+/* ---------- shell: rail + document ---------- */
+.shell{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:272px minmax(0,1fr);min-height:100vh}
+.rail{border-right:1px dashed var(--line2);padding:34px 26px 40px;position:relative}
+.rail-in{position:sticky;top:34px}
+.doc-tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--clay);text-transform:uppercase}
+.brand{font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.05;margin:8px 0 2px}
+.brand i{color:var(--clay);font-style:normal}
+.brand-sub{font-family:var(--mono);font-size:12px;color:var(--gray)}
+.meta{margin:26px 0 8px;border-top:1px solid var(--line)}
+.meta div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font-size:13px}
+.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding-top:2px}
+.meta dd{font-weight:550;text-align:right}
+.meta dd .live{color:var(--green)}
+.meta dd .live::before{content:"●";font-size:8px;vertical-align:2px;margin-right:5px}
+.index{margin-top:26px}
+.index p{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.index a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;margin:0 -8px;border-radius:6px;font-size:14px;color:var(--gray);border-left:2px solid transparent}
+.index a b{font-family:var(--mono);font-size:11.5px;font-weight:500;color:var(--dim)}
+.index a:hover{color:var(--ink);background:var(--paper2)}
+.index a.active{color:var(--ink);font-weight:600;border-left-color:var(--green);background:var(--green-t)}
+.index a.active b{color:var(--green)}
+.rail-links{margin-top:28px;display:flex;flex-direction:column;gap:7px;font-family:var(--mono);font-size:12.5px}
+.rail-links a{color:var(--gray)}.rail-links a:hover{color:var(--green)}
+.rail-note{margin-top:30px}
+
+main{padding:44px clamp(22px,4.5vw,64px) 0;min-width:0}
+.doc-head{border-bottom:2px solid var(--ink);padding-bottom:26px}
+.crumb{font-family:var(--mono);font-size:12px;color:var(--gray);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.crumb .chip{border:1px solid var(--line2);border-radius:999px;padding:2px 10px;background:var(--card)}
+.crumb .chip.g{color:var(--green);border-color:#b9cdbd;background:var(--green-t)}
+h1{font-family:var(--serif);font-weight:560;font-size:clamp(38px,5.2vw,62px);line-height:1.08;letter-spacing:-.015em;margin:20px 0 14px;max-width:15ch}
+h1 em{font-style:normal;color:var(--green)}
+.lead{color:var(--gray);font-size:17.5px;max-width:620px}
+.lead strong{color:var(--ink);font-weight:600}
+
+/* ---------- spec sections ---------- */
+section{padding:52px 0 10px;scroll-margin-top:24px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line2);padding-bottom:12px;margin-bottom:26px;flex-wrap:wrap}
+.sec-no{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--paper);background:var(--ink);border-radius:6px;padding:3px 9px}
+.sec-head h2{font-family:var(--serif);font-weight:580;font-size:clamp(26px,3.4vw,36px);letter-spacing:-.01em;line-height:1.1}
+.sec-head .hint{font-family:var(--mono);font-size:12px;color:var(--dim);margin-left:auto}
+p.body{color:var(--gray);font-size:16.5px;max-width:680px}
+p.body strong{color:var(--ink);font-weight:600}
+p.body+p.body{margin-top:12px}
+
+/* problem */
+.problem-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
+figure.spec-fig{border:1px solid var(--line2);background:var(--card);padding:10px;border-radius:10px;transform:rotate(1.2deg);box-shadow:4px 5px 0 rgba(29,28,23,.07)}
+figure.spec-fig img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:6px;filter:saturate(.92)}
+figure.spec-fig figcaption{font-family:var(--mono);font-size:11.5px;color:var(--gray);padding:9px 2px 2px;display:flex;justify-content:space-between}
+.accept{margin-top:26px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:20px 22px;max-width:680px}
+.accept h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);margin-bottom:12px;font-weight:600}
+.accept li{list-style:none;display:flex;gap:11px;padding:6px 0;color:var(--gray);font-size:15.5px}
+.accept li::before{content:"✓";flex:none;width:20px;height:20px;border:1.5px solid var(--green);color:var(--green);border-radius:5px;display:grid;place-items:center;font-size:12px;font-weight:700;margin-top:2px}
+.accept li b{color:var(--ink);font-weight:600}
+
+/* evidence table */
+.evidence{border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--card)}
+.evidence .row-h,.evidence .row{display:grid;grid-template-columns:130px minmax(0,1fr) 170px;gap:16px;padding:13px 20px;align-items:baseline}
+.evidence .row-h{background:var(--paper2);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);border-bottom:1px solid var(--line2)}
+.evidence .row{border-bottom:1px dotted var(--line)}
+.evidence .row:last-child{border-bottom:none}
+.evidence .val{font-family:var(--serif);font-size:30px;font-weight:580;line-height:1}
+.evidence .what{color:var(--gray);font-size:15px}
+.evidence .src{font-family:var(--mono);font-size:12px;color:var(--dim);text-align:right}
+.ev-note{margin:14px 4px 0}
+
+/* shipped / release notes */
+.release{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:24px 26px;margin-bottom:14px;position:relative;transition:border-color .15s}
+.release:hover{border-color:#b9c8bd}
+.release.featured{background:var(--green-t);border-color:#b9cdbd;padding:30px}
+.rel-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ver{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gray);border:1px solid var(--line2);background:var(--paper);border-radius:6px;padding:2px 8px}
+.pill{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 11px;border:1px solid}
+.pill.live{color:var(--green);border-color:#a9c6b1;background:#fff}
+.pill.beta{color:var(--clay);border-color:#e0bda6;background:var(--clay-t)}
+.pill.proto{color:var(--gray);border-color:var(--line2);background:var(--paper)}
+.release h3{font-family:var(--serif);font-weight:580;font-size:26px;margin:12px 0 6px;letter-spacing:-.01em}
+.release.featured h3{font-size:clamp(30px,4vw,40px)}
+.release p{color:var(--gray);font-size:15.5px;max-width:700px}
+.release p strong{color:var(--ink);font-weight:600}
+.rel-log{margin-top:14px;font-family:var(--mono);font-size:13px;color:var(--gray)}
+.rel-log li{list-style:none;padding:3px 0}
+.rel-log li::before{content:"+ ";color:var(--green);font-weight:600}
+.rel-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-family:var(--mono);font-size:13px}
+.rel-links a{color:var(--green);font-weight:600;border-bottom:1px solid #b9cdbd;padding-bottom:1px}
+.rel-links a:hover{border-bottom-color:var(--green)}
+.rel-note{position:absolute;top:22px;right:26px;text-align:right;max-width:150px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid2 .release{margin-bottom:0}
+.grid2 .release h3{font-size:22px}
+
+/* decision log */
+.decisions{margin-top:34px;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--card)}
+.decisions h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);padding:14px 20px 10px;font-weight:600}
+.decisions table{width:100%;border-collapse:collapse;font-size:14.5px}
+.decisions th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:left;padding:8px 20px;border-top:1px solid var(--line);background:var(--paper2)}
+.decisions td{padding:12px 20px;border-top:1px dotted var(--line);color:var(--gray);vertical-align:top}
+.decisions td:first-child{color:var(--ink);font-weight:600;width:34%}
+.decisions td .mono{font-size:12px;color:var(--clay)}
+
+/* principles + loop */
+.prin-grid{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:44px;align-items:start}
+.principle{display:flex;gap:16px;padding:16px 0;border-bottom:1px dotted var(--line2)}
+.principle:last-child{border-bottom:none}
+.principle .pn{font-family:var(--mono);font-size:12px;color:var(--clay);font-weight:600;padding-top:4px;flex:none;width:34px}
+.principle h3{font-family:var(--serif);font-weight:580;font-size:20px;margin-bottom:3px}
+.principle p{color:var(--gray);font-size:15px;max-width:560px}
+.loop{border:1px dashed var(--line2);border-radius:14px;padding:20px;background:var(--card);text-align:center}
+.loop figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:12px}
+.loop text{font-family:var(--mono);font-size:12.5px;fill:var(--ink);font-weight:600}
+.loop .sub{font-size:10px;fill:var(--dim);font-weight:400}
+
+/* changelog */
+.changelog{position:relative;margin-left:8px;padding-left:34px;border-left:2px solid var(--line2)}
+.change{position:relative;padding:0 0 30px}
+.change:last-child{padding-bottom:4px}
+.change::before{content:"";position:absolute;left:-42px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--green)}
+.change.minor::before{border-color:var(--line2)}
+.change .when{font-family:var(--mono);font-size:12px;color:var(--clay);font-weight:600}
+.change h3{font-family:var(--serif);font-weight:580;font-size:22px;margin:3px 0 2px}
+.change h3 .v{font-family:var(--mono);font-size:12px;color:var(--dim);font-weight:500;margin-left:8px}
+.change .org{font-family:var(--mono);font-size:12.5px;color:var(--green);font-weight:600}
+.change ul{margin-top:8px}
+.change li{list-style:none;color:var(--gray);font-size:15px;padding:3px 0 3px 20px;position:relative;max-width:660px}
+.change li::before{content:"–";position:absolute;left:2px;color:var(--dim)}
+.change li strong{color:var(--ink);font-weight:600}
+
+/* stack + certs */
+.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stack-card{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:18px 20px}
+.stack-card h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:10px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:12px;color:#55534b;background:var(--paper2);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+.certs{margin-top:14px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 22px}
+.certs li{list-style:none;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:11px 0;border-bottom:1px dotted var(--line);font-size:15px}
+.certs li:last-child{border-bottom:none}
+.certs li b{font-weight:600}
+.certs li span{font-family:var(--mono);font-size:12.5px;color:var(--dim)}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.road-col{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+.road-col.now{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.road-col h3{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;font-weight:600}
+.road-col.now h3{color:#d8a583}.road-col.next h3{color:var(--green)}.road-col.later h3{color:var(--dim)}
+.road-col li{list-style:none;font-size:15px;padding:7px 0 7px 22px;position:relative;color:var(--gray)}
+.road-col.now li{color:#cfccc2}
+.road-col li::before{content:"▸";position:absolute;left:2px;color:var(--clay)}
+.road-col li b{color:var(--ink);font-weight:600}.road-col.now li b{color:var(--paper)}
+
+/* next step */
+.next-step{margin:56px 0 0;background:var(--ink);color:var(--paper);border-radius:18px;padding:clamp(32px,5vw,56px);position:relative;overflow:hidden}
+.next-step .mono-tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:#d8a583}
+.next-step h2{font-family:var(--serif);font-weight:560;font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin:14px 0 12px;max-width:18ch}
+.next-step p{color:#b8b5aa;max-width:560px;font-size:16px}
+.next-step .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid #4a493f;color:var(--paper)}
+.btn:hover{background:#2a2922}
+.btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.btn.primary:hover{background:#fff}
+.next-step .note{color:#d8a583;position:absolute;right:34px;top:34px;transform:rotate(3deg)}
+footer{margin-top:56px;border-top:1px dashed var(--line2);padding:24px 0 40px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px;color:var(--dim)}
+footer a{color:var(--gray)}footer a:hover{color:var(--green)}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+@media(max-width:1020px){
+  .shell{grid-template-columns:1fr}
+  .rail{border-right:none;border-bottom:1px dashed var(--line2);padding:28px clamp(22px,4.5vw,64px) 22px}
+  .rail-in{position:static}
+  .meta{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+  .index{margin-top:18px}
+  .index nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  .index a{white-space:nowrap;border-left:none;border:1px solid var(--line);border-radius:999px;padding:6px 13px;margin:0;background:var(--card)}
+  .index a.active{border-color:#a9c6b1}
+  .rail-links{flex-direction:row;flex-wrap:wrap;gap:16px;margin-top:16px}
+  .rail-note{display:none}
+  .rel-note{position:static;text-align:left;margin-top:12px;max-width:none}
+}
+@media(max-width:760px){
+  .problem-grid,.prin-grid{grid-template-columns:1fr}
+  figure.spec-fig{max-width:260px}
+  .loop{max-width:300px}
+  .grid2,.stack-grid,.road{grid-template-columns:1fr}
+  .evidence .row-h{display:none}
+  .evidence .row{grid-template-columns:86px minmax(0,1fr);padding:14px 16px}
+  .evidence .src{display:none}
+  .evidence .val{font-size:25px}
+  .sec-head .hint{display:none}
+  .decisions td,.decisions th{padding:10px 14px}
+  .next-step .note{display:none}
+  section{padding-top:42px}
+}
 </style>
 </head>
 <body>
-<div class="glow" aria-hidden="true"></div>
-<nav aria-label="Main">
-  <div class="wrap navin">
-    <a class="brand" href="#top">Santhosh<span>.</span></a>
-    <div class="navlinks">
-      <a href="#why">How I work</a><a href="#work">Work</a><a href="#experience">Experience</a>
-      <a href="#leadership">Leadership</a><a href="#stack">Stack</a><a href="#education">Education</a>
+<div class="shell">
+
+  <!-- ============ LEFT RAIL: document metadata ============ -->
+  <aside class="rail">
+    <div class="rail-in">
+      <p class="doc-tag">Product Spec · PRD-SAN-001</p>
+      <p class="brand">Santhosh<i>.</i></p>
+      <p class="brand-sub">a product person, documented<br>like a product</p>
+
+      <dl class="meta">
+        <div><dt>Owner</dt><dd>Santhosh</dd></div>
+        <div><dt>Status</dt><dd><span class="live">Open to work</span></dd></div>
+        <div><dt>Location</dt><dd>Bengaluru, India</dd></div>
+        <div><dt>Version</dt><dd class="mono">2.0</dd></div>
+        <div><dt>Updated</dt><dd>Dec 2026</dd></div>
+        <div><dt>Reviewers</dt><dd>You, hopefully</dd></div>
+      </dl>
+
+      <div class="index">
+        <p>Contents</p>
+        <nav aria-label="Sections">
+          <a href="#problem"><b>01</b> Problem</a>
+          <a href="#evidence"><b>02</b> Evidence</a>
+          <a href="#shipped"><b>03</b> Shipped</a>
+          <a href="#principles"><b>04</b> Principles</a>
+          <a href="#changelog"><b>05</b> Changelog</a>
+          <a href="#stack"><b>06</b> Stack</a>
+          <a href="#roadmap"><b>07</b> Roadmap</a>
+          <a href="#next"><b>08</b> Next step</a>
+        </nav>
+      </div>
+
+      <div class="rail-links">
+        <a href="mailto:work.santhosh18@gmail.com">work.santhosh18@gmail.com</a>
+        <a href="https://www.linkedin.com/in/santhosh12/" target="_blank" rel="noopener">linkedin.com/in/santhosh12 ↗</a>
+        <a href="https://github.com/Santhosh1108" target="_blank" rel="noopener">github.com/Santhosh1108 ↗</a>
+      </div>
+      <p class="rail-note"><span class="note">read it like a spec,<br>judge it like a product</span></p>
     </div>
-    <a class="hire" href="#contact">Contact</a>
-  </div>
-</nav>
-<main id="top">
-  <!-- HERO -->
-  <header class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow"><span class="dot"></span> Bengaluru</span>
-        <h1>I build things, put them in front of people, and fix what breaks.<br><span class="grad"></span></h1>
-        <p class="name-line">Santhosh. IIIT Ranchi, Computer Science, 2026.</p>
-        <p class="lead">Most of what I know came from shipping small products and watching where they fell short. Right now that is Reply48, a lead platform for exporters. Before that, product and GTM work at a startup, and three years running media and events on campus.</p>
+  </aside>
+
+  <!-- ============ DOCUMENT ============ -->
+  <main id="top">
+    <header class="doc-head">
+      <div class="crumb">
+        <span class="chip">PRD-SAN-001</span>
+        <span class="chip g">Status: open to work</span>
+        <span class="chip">v2.0 · Dec 2026</span>
+      </div>
+      <h1>I build things, put them in front of people, and <em>fix what breaks.</em></h1>
+      <p class="lead">Santhosh, 20. <strong>IIIT Ranchi, Computer Science, class of 2026.</strong> Most of what I know came from shipping small products and watching where they fell short. This page is the spec. The work below is the evidence.</p>
+    </header>
+
+    <!-- 01 PROBLEM -->
+    <section id="problem" class="reveal">
+      <div class="sec-head"><span class="sec-no">01</span><h2>Problem</h2><span class="hint">// who this document is about</span></div>
+      <div class="problem-grid">
+        <div>
+          <p class="body">Teams do not need another person with opinions about products. They need someone who can take a messy problem, talk to the people who have it, ship a first version, and stay with it until it works.</p>
+          <p class="body">That is the work I have been doing: <strong>Reply48</strong> for exporters today, product and GTM inside a startup before that, and three years running media and events on campus. Small scope, real users, honest feedback.</p>
+          <div class="accept">
+            <h3>Acceptance criteria</h3>
+            <ul>
+              <li><span><b>Ships early.</b> A rough version in front of real users before a polished plan.</span></li>
+              <li><span><b>Learns from evidence.</b> Interviews and numbers first, opinions after.</span></li>
+              <li><span><b>Notices details.</b> Small inconsistencies are where trust leaks.</span></li>
+              <li><span><b>Stays with it.</b> Two or three tracks moving at once, none left idle.</span></li>
+            </ul>
+          </div>
+        </div>
+        <figure class="spec-fig">
+          <img src="photo.jpg" alt="Santhosh" loading="lazy">
+          <figcaption><span>Fig. 1</span><span>the owner</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 EVIDENCE -->
+    <section id="evidence" class="reveal">
+      <div class="sec-head"><span class="sec-no">02</span><h2>Evidence</h2><span class="hint">// numbers, with sources</span></div>
+      <div class="evidence" role="table" aria-label="Key numbers">
+        <div class="row-h" role="row"><span>Value</span><span>What it is</span><span style="text-align:right">Source</span></div>
+        <div class="row"><span class="val">20</span><span class="what">years old, already shipping</span><span class="src">owner</span></div>
+        <div class="row"><span class="val">10+</span><span class="what">gaming events run end to end, concept to registrations to execution</span><span class="src">Skiaverse</span></div>
+        <div class="row"><span class="val">10+</span><span class="what">flagship campus events coordinated, media operations included</span><span class="src">IIIT Ranchi</span></div>
+        <div class="row"><span class="val">16</span><span class="what">public repositories, built in the open</span><span class="src">GitHub</span></div>
+        <div class="row"><span class="val">2K</span><span class="what">followers watching the work happen in public</span><span class="src">LinkedIn</span></div>
+        <div class="row"><span class="val">48h</span><span class="what">for a verified importer to reply on Reply48, or the credit returns</span><span class="src">Reply48</span></div>
+      </div>
+      <p class="ev-note"><span class="note">small numbers, but every one is real ↑</span></p>
+    </section>
+
+    <!-- 03 SHIPPED -->
+    <section id="shipped" class="reveal">
+      <div class="sec-head"><span class="sec-no">03</span><h2>Shipped</h2><span class="hint">// release notes, newest first</span></div>
+
+      <article class="release featured">
+        <div class="rel-top"><span class="ver">current release</span><span class="pill beta">Beta · Live</span></div>
+        <h3>Reply48</h3>
+        <p>Exporters usually pay for lead lists and hope someone replies. Reply48 flips it: <strong>pay only when a verified importer actually replies within 48 hours.</strong> No reply, the credit comes back. Built for cross-border trade, currently in beta, supply side first.</p>
+        <ul class="rel-log">
+          <li>Verified-lead marketplace across selected countries, cross-border only</li>
+          <li>Credit-back model: payment tied to a reply, not a promise</li>
+          <li>Live product, real onboarding, customer conversations in progress</li>
+        </ul>
+        <div class="rel-links"><a href="https://reply48.vercel.app" target="_blank" rel="noopener">Live product ↗</a></div>
+        <p class="rel-note"><span class="note">the one I am<br>betting on</span></p>
+      </article>
+
+      <div class="grid2">
+        <article class="release">
+          <div class="rel-top"><span class="pill live">Live</span></div>
+          <h3>SpecLens</h3>
+          <p>Takes a rough product idea and walks it through structured discovery: state, PRD, critique, prototype. This page is written in its spirit.</p>
+          <div class="rel-links"><a href="https://speclens-delta.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Santhosh1108/speclens" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Case study</span></div>
+          <h3>MetricLens</h3>
+          <p>Reads product data from Google Sheets, computes the signup-to-core-action funnel first, then uses Gemini to interpret what the numbers say. In that order, on purpose.</p>
+          <div class="rel-links"><a href="case-study-3.html">Case study →</a><a href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Prototype</span></div>
+          <h3>Mortgage Copilot</h3>
+          <p>Turns scattered borrower context into a one-page brief before an advisor call, so the advisor walks in prepared.</p>
+          <div class="rel-links"><a href="https://santhosh1108.github.io/mortgage-copilot/" target="_blank" rel="noopener">Prototype ↗</a><a href="https://github.com/Santhosh1108/mortgage-copilot" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Discovery</span></div>
+          <h3>LinkedIn Conversation Tagger</h3>
+          <p>Tagging conversation states so follow-ups do not get lost. Scoped from <strong>customer interviews</strong>, prioritised with <strong>RICE</strong>.</p>
+          <ul class="rel-log"><li>Interview-led scope, not feature-led</li></ul>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Build</span></div>
+          <h3>InsightPDF</h3>
+          <p>Question answering over PDFs, with FAISS retrieval, Sentence Transformers embeddings and Groq inference. Built to learn where RAG breaks.</p>
+          <div class="rel-links"><a href="https://github.com/Santhosh1108/InsightPDF" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Automation</span></div>
+          <h3>Instagram Content Analyzer</h3>
+          <p>An n8n workflow that pulls 30 days of Reels data for a profile and flags which posts are actual outliers, and why.</p>
+          <div class="rel-links"><a href="https://github.com/Santhosh1108/Instagram-Content-Performance-Analyzer" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Automation</span></div>
+          <h3>Lead Generation Automation</h3>
+          <p>SerpAPI and Google Maps data, cleaned by an n8n pipeline into a Sheet that is ready for outreach.</p>
+          <div class="rel-links"><a href="https://github.com/Santhosh1108/lead-generation-automation" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+        <article class="release">
+          <div class="rel-top"><span class="pill proto">Ongoing</span></div>
+          <h3>Everything else</h3>
+          <p>Smaller builds, experiments and half-finished ideas live in the open. Some worked. The rest taught me something.</p>
+          <div class="rel-links"><a href="https://github.com/Santhosh1108" target="_blank" rel="noopener">All 16 repos ↗</a></div>
+        </article>
+      </div>
+
+      <div class="decisions">
+        <h3>Decision log</h3>
+        <table>
+          <tr><th>Decision</th><th>Why</th></tr>
+          <tr><td>Charge only on reply <span class="mono">· Reply48</span></td><td>Lead lists sell hope. Tying payment to a reply puts the risk on us, where it belongs.</td></tr>
+          <tr><td>Compute the funnel before AI interprets it <span class="mono">· MetricLens</span></td><td>Numbers first, narrative second. Otherwise the model invents a story the data never told.</td></tr>
+          <tr><td>Beta and customer talks before ads <span class="mono">· Reply48</span></td><td>Supply and proof first. Paid growth on an unproven loop just burns money faster.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- 04 PRINCIPLES -->
+    <section id="principles" class="reveal">
+      <div class="sec-head"><span class="sec-no">04</span><h2>Principles</h2><span class="hint">// how the work gets done</span></div>
+      <div class="prin-grid">
+        <div>
+          <div class="principle"><span class="pn">P-01</span><div><h3>Ship early, then listen</h3><p>A rough version in front of real users teaches more than a polished plan. Most things above started that way.</p></div></div>
+          <div class="principle"><span class="pn">P-02</span><div><h3>Learn by building</h3><p>New domain or tool, I build something small with it first. That is how the analytics, RAG and automation work happened.</p></div></div>
+          <div class="principle"><span class="pn">P-03</span><div><h3>Think like an owner</h3><p>Founder's Office work taught me to ask what an outcome costs, not just what a task needs.</p></div></div>
+          <div class="principle"><span class="pn">P-04</span><div><h3>Product, with a technical base</h3><p>CS degree, and I still build. It helps when a product decision turns into an engineering one.</p></div></div>
+        </div>
+        <figure class="loop">
+          <svg viewBox="0 0 200 190" width="190" height="181" role="img" aria-label="Build, measure, learn loop">
+            <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e5c46"/></marker></defs>
+            <circle cx="100" cy="92" r="62" fill="none" stroke="#cbc2ab" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <path d="M138 48 A62 62 0 0 1 158 96" fill="none" stroke="#1e5c46" stroke-width="1.8" marker-end="url(#arr)"/>
+            <path d="M150 138 A62 62 0 0 1 78 152" fill="none" stroke="#1e5c46" stroke-width="1.8" marker-end="url(#arr)"/>
+            <path d="M46 128 A62 62 0 0 1 74 40" fill="none" stroke="#1e5c46" stroke-width="1.8" marker-end="url(#arr)"/>
+            <circle cx="100" cy="30" r="27" fill="#e9f1ea" stroke="#1e5c46" stroke-width="1.5"/>
+            <text x="100" y="28" text-anchor="middle">BUILD</text><text class="sub" x="100" y="42" text-anchor="middle">small, real</text>
+            <circle cx="156" cy="126" r="27" fill="#fffdf8" stroke="#b4552d" stroke-width="1.5"/>
+            <text x="156" y="124" text-anchor="middle">MEASURE</text><text class="sub" x="156" y="138" text-anchor="middle">users, numbers</text>
+            <circle cx="44" cy="126" r="27" fill="#fffdf8" stroke="#1d1c17" stroke-width="1.5"/>
+            <text x="44" y="124" text-anchor="middle">LEARN</text><text class="sub" x="44" y="138" text-anchor="middle">fix, repeat</text>
+          </svg>
+          <figcaption>Fig. 2 — the loop, on repeat</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 CHANGELOG -->
+    <section id="changelog" class="reveal">
+      <div class="sec-head"><span class="sec-no">05</span><h2>Changelog</h2><span class="hint">// version history</span></div>
+      <div class="changelog">
+        <article class="change">
+          <p class="when">2026 — present</p>
+          <h3>Reply48, in beta<span class="v">v2.0</span></h3>
+          <p class="org">Founder · cross-border trade</p>
+          <ul>
+            <li>Building the verified-lead platform where exporters pay only on reply.</li>
+            <li>Customer conversations and supply first, paid growth after proof.</li>
+          </ul>
+        </article>
+        <article class="change">
+          <p class="when">2022 — 2026</p>
+          <h3>B.Tech, Computer Science and Engineering<span class="v">v1.0</span></h3>
+          <p class="org">IIIT Ranchi · class of 2026</p>
+          <ul>
+            <li>Engineering base, plus three years of leadership alongside the degree.</li>
+          </ul>
+        </article>
+        <article class="change minor">
+          <p class="when">2023 — 2026</p>
+          <h3>Secretary<span class="v">v0.3</span></h3>
+          <p class="org">IIIT Ranchi Media Council</p>
+          <ul>
+            <li>Rose from <strong>PR team to Joint Secretary to Secretary</strong>.</li>
+            <li>Coordinated <strong>10+ flagship campus events</strong> and their media operations, convocation coverage and live broadcasts included.</li>
+          </ul>
+        </article>
+        <article class="change minor">
+          <p class="when">2024 — 2026</p>
+          <h3>Head<span class="v">v0.2</span></h3>
+          <p class="org">Piccell · Photography Club, IIIT Ranchi</p>
+          <ul>
+            <li>Rose from member to <strong>Head of the club</strong>.</li>
+            <li>Ran workshops, competitions and coverage of major campus events.</li>
+          </ul>
+        </article>
+        <article class="change">
+          <p class="when">Nov 2023 — Jan 2024</p>
+          <h3>Founder's Office Intern<span class="v">v0.1</span></h3>
+          <p class="org">Skiaverse · gamified learning platform</p>
+          <ul>
+            <li>Ran <strong>10+ gaming events</strong> and college GTM end to end: concept, promotion, registrations, execution.</li>
+            <li>Worked on <strong>product ideation</strong> with the founding team, turning early ideas into Figma concepts, user flows and prototypes.</li>
+            <li>Built <strong>event-led go-to-market</strong> that brought students in and kept them participating.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 STACK -->
+    <section id="stack" class="reveal">
+      <div class="sec-head"><span class="sec-no">06</span><h2>Stack &amp; certifications</h2><span class="hint">// tools, verified</span></div>
+      <div class="stack-grid">
+        <div class="stack-card"><h3>Product</h3><div class="chips"><span>Discovery</span><span>Customer interviews</span><span>RICE</span><span>PRDs</span><span>Roadmapping</span><span>GTM</span></div></div>
+        <div class="stack-card"><h3>Build</h3><div class="chips"><span>Rapid prototyping</span><span>Figma</span><span>APIs</span><span>n8n</span><span>Apps Script</span><span>GitHub</span></div></div>
+        <div class="stack-card"><h3>AI &amp; data</h3><div class="chips"><span>LLM products</span><span>RAG</span><span>Gemini</span><span>Groq</span><span>Funnel analytics</span><span>KPI tracking</span></div></div>
+        <div class="stack-card"><h3>Operations</h3><div class="chips"><span>Event operations</span><span>Community</span><span>Stakeholders</span><span>Scrum</span><span>Execution</span></div></div>
+        <div class="stack-card"><h3>Growth</h3><div class="chips"><span>Event-led GTM</span><span>Content</span><span>Lead generation</span><span>Outreach</span><span>Positioning</span></div></div>
+        <div class="stack-card"><h3>Base</h3><div class="chips"><span>B.Tech CSE</span><span>16 public repos</span><span>Web prototypes</span><span>Automation</span></div></div>
+      </div>
+      <ul class="certs">
+        <li><b>Scrum Fundamentals Certified (SFC)</b><span>SCRUMstudy · 2026</span></li>
+        <li><b>Google Project Management: Foundations</b><span>Course 1 · Coursera</span></li>
+        <li><b>Product Management Basics</b><span>Pendo</span></li>
+        <li><b>Executive Diploma in Strategic Management</b><span>MTF Institute · Udemy</span></li>
+        <li><b>Technical Product Management</b><span>Udemy</span></li>
+      </ul>
+    </section>
+
+    <!-- 07 ROADMAP -->
+    <section id="roadmap" class="reveal">
+      <div class="sec-head"><span class="sec-no">07</span><h2>Roadmap</h2><span class="hint">// now / next / later</span></div>
+      <div class="road">
+        <div class="road-col now">
+          <h3>Now</h3>
+          <ul>
+            <li><b>Reply48 beta</b> — supply side and customer talks</li>
+            <li>Talking to exporters and importers, weekly</li>
+            <li>Writing and building in public</li>
+          </ul>
+        </div>
+        <div class="road-col next">
+          <h3>Next</h3>
+          <ul>
+            <li><b>A product, APM or Founder's Office role</b> where I can own a problem end to end</li>
+            <li>Deeper on analytics and AI product craft</li>
+          </ul>
+        </div>
+        <div class="road-col later">
+          <h3>Later</h3>
+          <ul>
+            <li>Keep shipping small things</li>
+            <li>Grow Reply48 if the beta earns it</li>
+            <li>Whatever the evidence points to</li>
+          </ul>
+        </div>
+      </div>
+      <p class="ev-note"><span class="note">roadmap subject to evidence, like any good one</span></p>
+    </section>
+
+    <!-- 08 NEXT STEP -->
+    <section id="next" class="reveal" style="padding-top:10px">
+      <div class="next-step">
+        <p class="mono-tag">08 · Next step</p>
+        <h2>If you are building something, I would like to help.</h2>
+        <p>Based in Bengaluru, open to product, APM, Founder's Office, operations and growth roles. Email is the fastest way to reach me.</p>
         <div class="actions">
-          <a class="btn primary" href="#work">See the work</a>
-          <a class="btn" href="mailto:work.santhosh18@gmail.com">Email me</a>
+          <a class="btn primary" href="mailto:work.santhosh18@gmail.com">work.santhosh18@gmail.com</a>
           <a class="btn" href="https://www.linkedin.com/in/santhosh12/" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn" href="https://github.com/Santhosh1108" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
-        <p class="hero-meta">Open to <b>Product · APM · Founder's Office · Operations · Growth</b> roles.</p>
+        <span class="note">one real problem,<br>owned end to end</span>
       </div>
-      <div class="photo-card">
-        <img class="photo" src="photo.jpg" alt="Portrait of Santhosh" width="360" height="450">
-        <div class="photo-badge"><b>Santhosh</b><span>IIIT Ranchi '26 · Bengaluru</span></div>
-      </div>
-    </div>
-  </header>
+    </section>
 
-  <!-- NUMBERS -->
-  <div class="numbers" aria-label="Key numbers">
-    <div class="wrap num-grid">
-      <div class="num"><b>20</b><span>years old</span></div>
-      <div class="num"><b>10+</b><span>gaming events run at Skiaverse</span></div>
-      <div class="num"><b>10+</b><span>flagship campus events led</span></div>
-      <div class="num"><b>16</b><span>public repos on GitHub</span></div>
-      <div class="num"><b>2K</b><span>followers on LinkedIn</span></div>
-      <div class="num"><b>48h</b><span>to get a reply on Reply48, or the credit returns</span></div>
-    </div>
-  </div>
+    <footer>
+      <span>© 2026 Santhosh · Bengaluru</span>
+      <span>PRD-SAN-001 · v2.0</span>
+      <span><a href="https://reply48.vercel.app" target="_blank" rel="noopener">Reply48</a> · <a href="#top">Back to top ↑</a></span>
+    </footer>
+  </main>
+</div>
 
-  <!-- WHY ME -->
-  <section id="why">
-    <div class="wrap">
-      <p class="kicker">// how I work</p>
-      <h2>How I work.</h2>
-      <p class="sub">Three habits that show up in everything below.</p>
-      <div class="pros">
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>I ship early</h3><p>A rough version in front of real users teaches more than a polished plan. Most projects below started that way.</p></article>
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>I learn by doing</h3><p>New domain or tool, I build something small with it first. That is how the analytics, RAG and automation work below happened.</p></article>
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>I notice details</h3><p>Small inconsistencies are usually where trust leaks. I tend to catch them before users do.</p></article>
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>I keep things moving</h3><p>Two or three tracks at once is normal for me: building, outreach, operations.</p></article>
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>I think like an owner</h3><p>Founder's Office work taught me to ask what an outcome costs, not just what a task needs.</p></article>
-        <article class="pro reveal"><div class="ico" aria-hidden="true"></div><h3>Product, with a technical base</h3><p>CS degree, and I still build. It helps when a product decision turns into an engineering one.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORK -->
-  <section id="work">
-    <div class="wrap">
-      <p class="kicker">// selected work</p>
-      <h2>Selected work.</h2>
-      <p class="sub">A few things I have built. Links go to the live product or the code.</p>
-      <div class="projects">
-        <article class="card featured reveal">
-          <span class="tag amber">Live</span>
-          <h3>Reply48</h3>
-          <p>Exporters usually pay for lead lists and hope someone replies. Reply48 charges only when a verified importer actually replies within 48 hours. Built for cross-border trade, currently in beta.</p>
-          <p class="promise">Pay for replies, <span>not promises.</span></p>
-          <div class="stack"><span class="pill">Marketplace</span><span class="pill">B2B Trade</span><span class="pill">Verified Leads</span><span class="pill">Stripe</span><span class="pill">Hackathon Build</span></div>
-          <div class="row"><a class="btn primary" href="https://reply48.vercel.app/" target="_blank" rel="noopener">Live product ↗</a></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">AI product · Live</span>
-          <h3>SpecLens</h3>
-          <p>Takes a rough product idea and walks it through structured discovery: state, PRD, critique, prototype.</p>
-          <div class="stack"><span class="pill">AI Product</span><span class="pill">Product Discovery</span><span class="pill">PRDs</span><span class="pill">Prototyping</span></div>
-          <div class="row"><a class="btn primary" href="https://speclens-delta.vercel.app/" target="_blank" rel="noopener">Live product ↗</a><a class="btn" href="https://github.com/Santhosh1108/speclens" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">Product analytics</span>
-          <h3>MetricLens</h3>
-          <p>Reads product data from Google Sheets, computes the signup-to-core-action funnel first, then uses Gemini to interpret what the numbers say. In that order, on purpose.</p>
-          <div class="stack"><span class="pill">Product Analytics</span><span class="pill">Gemini</span><span class="pill">Apps Script</span><span class="pill">Funnel Analysis</span></div>
-          <div class="row"><a class="btn primary" href="case-study-3.html">Case study →</a><a class="btn" href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">AI copilot · Live prototype</span>
-          <h3>Mortgage Copilot</h3>
-          <p>Turns scattered borrower context into a one-page brief before an advisor call.</p>
-          <div class="stack"><span class="pill">AI Copilot</span><span class="pill">Fintech</span><span class="pill">Prototype</span></div>
-          <div class="row"><a class="btn primary" href="https://santhosh1108.github.io/mortgage-copilot/" target="_blank" rel="noopener">Live prototype ↗</a><a class="btn" href="https://github.com/Santhosh1108/mortgage-copilot" target="_blank" rel="noopener">GitHub ↗</a></div>
-        </article>
-
-        <article class="card reveal">
-          <img class="thumb" src="case-study-1-thumb.jpg" alt="LinkedIn Conversation Tagger preview" loading="lazy">
-          <span class="tag">Discovery · Case study</span>
-          <h3>LinkedIn Conversation Tagger</h3>
-          <p>Tagging conversation states so follow-ups do not get lost. Scoped from <strong>customer interviews</strong> and scoped with <strong>RICE prioritisation</strong>.</p>
-          <div class="stack"><span class="pill">Customer Interviews</span><span class="pill">RICE</span><span class="pill">Workflow Design</span></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">RAG · AI</span>
-          <h3>InsightPDF</h3>
-          <p>Question answering over PDFs, with FAISS retrieval and Groq inference. Built to learn where RAG breaks.</p>
-          <div class="stack"><span class="pill">RAG</span><span class="pill">FAISS</span><span class="pill">Sentence Transformers</span><span class="pill">Groq</span></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">Automation · n8n</span>
-          <h3>Instagram Content Performance Analyzer</h3>
-          <p>Pulls 30 days of Reels data for a profile and flags which posts are actually outliers, and why.</p>
-          <div class="stack"><span class="pill">n8n</span><span class="pill">Content Analytics</span><span class="pill">30-Day Metrics</span></div>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">Automation · n8n</span>
-          <h3>Lead Generation Automation</h3>
-          <p>SerpAPI and Google Maps data, cleaned into a Sheet that is ready for outreach.</p>
-          <div class="stack"><span class="pill">n8n</span><span class="pill">SerpAPI</span><span class="pill">Google Maps</span><span class="pill">Google Sheets</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="wrap">
-      <p class="kicker">// experience</p>
-      <h2>Experience.</h2>
-      <p class="sub">Inside a startup, next to the founders.</p>
-      <article class="card wide reveal">
-        <div class="role-head"><h3>Founder's Office Intern</h3><span class="when">Nov 2023 - Jan 2024</span></div>
-        <p class="org">Skiaverse · Gamified learning platform</p>
-        <ul class="ticks">
-          <li>Ran <strong>10+ gaming events</strong> and college GTM end to end: concept, promotion, registrations, execution.</li>
-          <li>Worked on <strong>product ideation</strong> with the founding team, turning early ideas into Figma concepts, user flows and prototypes.</li>
-          <li>Built <strong>event-led go-to-market</strong>: campaigns that brought students in and kept them participating.</li>
-          <li>Shaped pitch narratives, value propositions and product positioning for external audiences.</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <!-- LEADERSHIP -->
-  <section id="leadership">
-    <div class="wrap">
-      <p class="kicker">// leadership</p>
-      <h2>Leadership.</h2>
-      <p class="sub">Three years at IIIT Ranchi, in two organisations at once.</p>
-      <div class="split">
-        <article class="card reveal">
-          <div class="role-head"><h3>Secretary</h3><span class="when">2023 - 2026</span></div>
-          <p class="org">IIIT Ranchi Media Council</p>
-          <ul class="ticks">
-            <li>Rose from <strong>PR team to Joint Secretary to Secretary</strong>.</li>
-            <li>Coordinated <strong>10+ flagship campus events</strong> and their media operations.</li>
-            <li>Owned convocation media coverage, live broadcasts and college social channels.</li>
-          </ul>
-        </article>
-        <article class="card reveal">
-          <div class="role-head"><h3>Head</h3><span class="when">2024 - 2026</span></div>
-          <p class="org">Piccell · Photography Club, IIIT Ranchi</p>
-          <ul class="ticks">
-            <li>Rose from member to <strong>Head of the club</strong>.</li>
-            <li>Ran workshops, competitions and campus event coverage.</li>
-            <li>Led the team covering major campus events.</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- STACK -->
-  <section id="stack">
-    <div class="wrap">
-      <p class="kicker">// stack</p>
-      <h2>Tools and skills.</h2>
-      <div class="stack-grid">
-        <article class="stack-card reveal"><h3>Product</h3><div class="stack"><span class="pill">Product Discovery</span><span class="pill">Customer Interviews</span><span class="pill">RICE Prioritisation</span><span class="pill">PRDs</span><span class="pill">Roadmapping</span><span class="pill">GTM</span></div></article>
-        <article class="stack-card reveal"><h3>Build</h3><div class="stack"><span class="pill">Rapid Prototyping</span><span class="pill">Figma</span><span class="pill">APIs</span><span class="pill">n8n Automation</span><span class="pill">Apps Script</span><span class="pill">GitHub</span></div></article>
-        <article class="stack-card reveal"><h3>AI and Data</h3><div class="stack"><span class="pill">LLM Products</span><span class="pill">RAG</span><span class="pill">Gemini</span><span class="pill">Groq</span><span class="pill">Funnel Analytics</span><span class="pill">KPI Tracking</span></div></article>
-        <article class="stack-card reveal"><h3>Operations</h3><div class="stack"><span class="pill">Event Operations</span><span class="pill">Community Building</span><span class="pill">Stakeholder Management</span><span class="pill">Scrum</span><span class="pill">Execution</span></div></article>
-        <article class="stack-card reveal"><h3>Growth</h3><div class="stack"><span class="pill">Event-Led GTM</span><span class="pill">Content</span><span class="pill">Lead Generation</span><span class="pill">Outreach</span><span class="pill">Positioning</span></div></article>
-        <article class="stack-card reveal"><h3>Engineering Base</h3><div class="stack"><span class="pill">B.Tech CSE</span><span class="pill">16 Public Repos</span><span class="pill">Web Prototypes</span><span class="pill">Workflow Automation</span></div></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="wrap">
-      <p class="kicker">// education and certifications</p>
-      <h2>Education and certifications.</h2>
-      <article class="card wide reveal">
-        <div class="role-head"><h3>IIIT Ranchi</h3><span class="when">2022 - 2026</span></div>
-        <p class="org">B.Tech, Computer Science and Engineering · Class of 2026</p>
-        <p>Alongside the degree: Media Council Secretary and Piccell Head.</p>
-      </article>
-      <div class="certs">
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>Scrum Fundamentals Certified (SFC)</h3><p>SCRUMstudy · 2026</p></div></article>
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>Google Project Management: Foundations</h3><p>Course 1 of the Google Project Management programme · Coursera</p></div></article>
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>Product Management Basics</h3><p>Pendo</p></div></article>
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>Executive Diploma in Strategic Management</h3><p>MTF Institute · Udemy</p></div></article>
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>Technical Product Management</h3><p>Udemy</p></div></article>
-        <article class="cert reveal"><div class="badge" aria-hidden="true"></div><div><h3>LinkedIn</h3><p>2K followers. I post what I am building and learning.</p></div></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <div class="wrap" id="contact">
-    <div class="cta reveal">
-      <p class="kicker">Open to Product · APM · Founder's Office · Operations · Growth</p>
-      <h2>If you are building something,<br>I would like to help.</h2>
-      <p class="sub">Based in Bengaluru, open to product, operations and Founder's Office roles. Email is the fastest way to reach me.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:work.santhosh18@gmail.com">work.santhosh18@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com/in/santhosh12/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn" href="https://github.com/Santhosh1108" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-    </div>
-  </div>
-</main>
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 Santhosh · Bengaluru, India</span>
-    <span><a href="https://reply48.vercel.app/" target="_blank" rel="noopener">Reply48</a> · <a href="#work">Work</a> · <a href="#top">Back to top ↑</a></span>
-  </div>
-</footer>
 <script>
 (function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
-  },{threshold:.12});
-  els.forEach(function(e){io.observe(e)});
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    els.forEach(function(e){e.classList.add('in')});
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  }
+  // rail active section
+  var links = {};
+  document.querySelectorAll('.index a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+  if('IntersectionObserver' in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.values(links).forEach(function(a){a.classList.remove('active')});
+          var a = links[en.target.id]; if(a) a.classList.add('active');
+        }
+      });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    Object.keys(links).forEach(function(id){ var s=document.getElementById(id); if(s) spy.observe(s); });
+  }
 })();
 </script>
 </body>
