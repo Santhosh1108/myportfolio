@@ -1,8 +1,8 @@
-# Santhosh Bommasamudram - Portfolio
+# Santhosh - Portfolio
 
 **Ready to build. Ready to learn.**
 
-Personal portfolio of Santhosh Bommasamudram, 20, product builder and IIIT Ranchi
+Personal portfolio of Santhosh, 20, product builder and IIIT Ranchi
 Computer Science graduate (class of 2026), based in Bengaluru.
 
 Live: https://myportfolio-tvq8.vercel.app/
