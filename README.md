@@ -23,7 +23,7 @@ Live: https://myportfolio-tvq8.vercel.app/
 
 ## Background
 
-- Founder's Office, Skiaverse (Nov 2023 - Jan 2024): product ideation,
+- Founder's Office Intern, Skiaverse (Nov 2023 - Jan 2024): product ideation,
   10+ gaming events, event-led GTM.
 - Secretary, IIIT Ranchi Media Council (2023 - 2026): 10+ flagship campus events.
 - Head, Piccell photography club (2024 - 2026).
