@@ -1,16 +1,156 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MetricLens Case Study</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetricLens Case Study - Santhosh Bommasamudram</title>
+<meta name="description" content="MetricLens: an AI product analytics agent that turns Google Sheets product data into KPI analysis, funnel diagnostics and decision-ready reports.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%238b5cf6'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#0a0a0a;--card:#121212;--line:#242424;--text:#f5f5f5;--muted:#929292;--accent:#a855f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{max-width:1060px;margin:auto;padding:0 24px}nav{position:sticky;top:0;background:rgba(10,10,10,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}.navin{height:70px;display:flex;justify-content:space-between;align-items:center}.muted{color:var(--muted)}.eyebrow{color:#c084fc;font-size:12px;letter-spacing:.15em;text-transform:uppercase}.hero{padding:88px 0 55px}.hero h1{font-size:62px;line-height:1.03;letter-spacing:-.05em;margin:14px 0}.lead{font-size:21px;color:#b8b8b8;max-width:860px}.actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}.btn{padding:12px 18px;border:1px solid #383838;border-radius:9px}.primary{background:var(--accent);border-color:var(--accent);color:#0a0a0a;font-weight:700}section{padding:68px 0;border-top:1px solid var(--line)}h2{font-size:36px;letter-spacing:-.03em;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}.arch{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:25px}.box{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:10px;text-align:center}.arrow{text-align:center;color:#777;align-self:center}.funnel{display:grid;gap:8px;max-width:760px;margin-top:22px}.funnel div{background:var(--card);border:1px solid var(--line);padding:13px 16px;border-radius:9px}.callout{border-left:3px solid var(--accent);padding:16px 20px;background:var(--card);margin-top:22px}table{width:100%;border-collapse:collapse;margin-top:22px;background:var(--card)}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{color:#d5a9ff}
-@media(max-width:780px){.hero h1{font-size:45px}.grid{grid-template-columns:1fr}.arch{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}
-</style></head>
-<body><nav><div class="wrap navin"><strong>MetricLens</strong><a class="muted" href="index.html">← Portfolio</a></div></nav>
-<header class="hero"><div class="wrap"><div class="eyebrow">// case study · 2026</div><h1>MetricLens — AI Product Analytics Reporting Agent</h1><p class="lead">A cloud-first workflow that turns structured product data into KPI analysis, funnel diagnostics, segment insights, AI-assisted hypotheses, and automated decision-ready reports.</p><div class="actions"><a class="btn primary" href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank">GitHub ↗</a></div></div></header>
-<section><div class="wrap"><h2>The problem</h2><p class="muted">Product information can be spread across events, user attributes, feature usage, and historical metrics. Turning it into a repeatable product review can require manual analysis and interpretation.</p><div class="callout"><strong>Question:</strong> Can a lightweight AI workflow transform structured product analytics into a repeatable, decision-oriented report while keeping the underlying metrics deterministic?</div></div></section>
-<section><div class="wrap"><h2>Workflow</h2><div class="arch"><div class="box">Google Sheets<br><small>Users · Events · Features · History</small></div><div class="arrow">→</div><div class="box">Apps Script<br><small>Aggregation + analytics</small></div><div class="arrow">→</div><div class="box">Gemini<br><small>Interpretation</small></div></div><div class="arch"><div class="box">KPI Engine<br><small>Metrics + funnel</small></div><div class="arrow">→</div><div class="box">Google Docs<br><small>Structured report</small></div><div class="arrow">→</div><div class="box">PDF + Drive<br><small>Archive</small></div></div></div></section>
-<section><div class="wrap"><h2>Analytics engine</h2><div class="grid"><div class="card"><h3>Activation & KPI analysis</h3><p class="muted">Deterministic period comparison before Gemini interprets the data.</p></div><div class="card"><h3>Complete funnel</h3><p class="muted">Six steps from signup to core action, with user counts, conversion rates, and step drop-off.</p></div><div class="card"><h3>Segments</h3><p class="muted">Activation by platform, acquisition channel, and plan.</p></div><div class="card"><h3>Feature + historical context</h3><p class="muted">Feature adoption and historical activation/retention provide additional product context.</p></div></div><div class="funnel"><div>01 · Signup</div><div>02 · Onboarding Started</div><div>03 · Step 1 Completed</div><div>04 · Step 2 Completed</div><div>05 · Step 3 Completed</div><div>06 · Core Action Completed</div></div></div></section>
-<section><div class="wrap"><h2>AI layer</h2><p class="muted">Gemini is not the source of truth for the KPI calculations. MetricLens computes numerical evidence first, then uses Gemini to interpret that evidence.</p><div class="grid"><div class="card"><h3>Evidence</h3><p class="muted">Calculated KPIs, funnel movement, segments, feature adoption, and historical metrics.</p></div><div class="card"><h3>Hypotheses</h3><p class="muted">Potential explanations are clearly separated from observed evidence.</p></div><div class="card"><h3>Experiment</h3><p class="muted">The report translates product friction into a measurable experiment recommendation.</p></div><div class="card"><h3>Guardrails</h3><p class="muted">Primary and guardrail metrics keep recommendations measurable.</p></div></div></div></section>
-<section><div class="wrap"><h2>Automated report</h2><table><tr><th>Output</th><th>Purpose</th></tr><tr><td>Executive summary</td><td>Fast review of the main product signals</td></tr><tr><td>KPI + funnel tables</td><td>Inspect numerical evidence</td></tr><tr><td>Segment + feature analysis</td><td>Locate meaningful differences</td></tr><tr><td>AI analysis</td><td>Interpret evidence and frame hypotheses</td></tr><tr><td>Experiment + guardrails</td><td>Translate analysis into a testable next step</td></tr></table></div></section>
-<section><div class="wrap"><h2>Limitations</h2><p class="muted">The included portfolio dataset is synthetic. Pre/post comparisons are descriptive and do not establish causality. Gemini model availability is account/API dependent.</p></div></section>
-<section><div class="wrap"><h2>Stack</h2><p class="muted">Google Apps Script · Google Sheets · Gemini API · Google Docs · Google Drive · Product Analytics · Funnel Analysis · Workflow Automation</p><div class="actions"><a class="btn primary" href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank">View source on GitHub ↗</a><a class="btn" href="index.html">Back to portfolio</a></div></div></section>
-</body></html>
+:root{--bg:#08080c;--card:#12121b;--card2:#171724;--line:#23232f;--text:#f4f4f8;--muted:#a7a7b8;--violet:#8b5cf6;--violet2:#c084fc;--amber:#fbbf24;--mint:#34d399;--grad:linear-gradient(92deg,#c084fc,#8b5cf6 45%,#fbbf24 110%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+::selection{background:var(--violet);color:#fff}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+.glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(700px 420px at 85% -5%,rgba(139,92,246,.22),transparent 65%),radial-gradient(600px 400px at -10% 40%,rgba(251,191,36,.07),transparent 65%)}
+nav,main,footer{position:relative;z-index:1}
+nav{position:sticky;top:0;z-index:50;background:rgba(8,8,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{height:68px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:18px;letter-spacing:-.02em}
+.brand span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.back{color:var(--muted);font-weight:600;font-size:14.5px}
+.back:hover{color:#fff}
+.hero{padding:84px 0 56px}
+.eyebrow{color:var(--violet2);font-size:12.5px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.04;letter-spacing:-.035em;font-weight:850;margin:16px 0 18px}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:820px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;padding:12px 20px;border:1px solid #34344a;border-radius:12px;font-weight:650;font-size:15px;transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--violet)}
+.btn.primary{background:var(--grad);border-color:transparent;color:#0b0b10;font-weight:800}
+section{padding:64px 0 8px;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.03em;font-weight:830;margin-bottom:14px}
+.muted{color:var(--muted);font-size:16.5px;max-width:820px}
+.callout{border-left:3px solid var(--violet);padding:18px 22px;background:linear-gradient(120deg,#1b1230,var(--card));border-radius:0 14px 14px 0;margin-top:24px;font-size:16.5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:19px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:15px}
+.arch{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;margin-top:26px}
+.box{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid #4c3a7d;padding:20px 16px;border-radius:14px;text-align:center;font-weight:750}
+.box small{display:block;color:var(--muted);font-weight:500;margin-top:5px;font-size:13px}
+.arrow{align-self:center;color:var(--violet2);font-size:20px;font-weight:800}
+.funnel{display:grid;gap:8px;max-width:760px;margin-top:24px}
+.funnel div{background:var(--card);border:1px solid var(--line);padding:13px 18px;border-radius:10px;font-weight:600}
+.funnel b{color:var(--amber);margin-right:10px}
+table{width:100%;border-collapse:collapse;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);font-size:15px}
+th{color:var(--violet2)}
+td{color:var(--muted)}
+td:first-child{color:var(--text);font-weight:650}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{background:#1a1a28;border:1px solid #2b2b3d;padding:5px 11px;border-radius:8px;font-size:12.5px;color:#c9c9da;font-weight:550}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:30px 0 38px;color:#7c7c8e;font-size:14px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.arch{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.hero{padding:56px 0 44px}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<nav aria-label="Case study"><div class="wrap navin"><a class="brand" href="index.html">Santhosh<span>.</span></a><a class="back" href="index.html">← Back to portfolio</a></div></nav>
+<main>
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">// Case study · Product analytics</p>
+  <h1>MetricLens<br><span class="grad">AI Product Analytics Agent</span></h1>
+  <p class="lead">A cloud-first workflow that turns structured product data into KPI analysis, funnel diagnostics, segment insights, AI-assisted hypotheses and automated, decision-ready reports.</p>
+  <div class="actions"><a class="btn primary" href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank" rel="noopener">View source on GitHub ↗</a><a class="btn" href="index.html#work">More work</a></div>
+</div></header>
+
+<section><div class="wrap reveal">
+  <h2>The problem</h2>
+  <p class="muted">Product information sits spread across events, user attributes, feature usage and historical metrics. Turning it into a repeatable product review usually means manual analysis and manual interpretation, every single time.</p>
+  <div class="callout"><strong>The question:</strong> can a lightweight AI workflow turn structured product analytics into a repeatable, decision-oriented report, while keeping the underlying metrics deterministic?</div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>The workflow</h2>
+  <p class="muted">Numbers first, AI second. The pipeline computes the evidence, then Gemini interprets it.</p>
+  <div class="arch">
+    <div class="box">Google Sheets<small>Users · Events · Features · History</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div class="box">Apps Script<small>Aggregation + analytics engine</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div class="box">Gemini<small>Interpretation + hypotheses</small></div>
+  </div>
+  <div class="arch">
+    <div class="box">KPI Engine<small>Metrics + full funnel</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div class="box">Google Docs<small>Structured report</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div class="box">PDF + Drive<small>Archived automatically</small></div>
+  </div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>The analytics engine</h2>
+  <div class="grid">
+    <article class="card"><h3>Activation and KPI analysis</h3><p>Deterministic period comparison computed before Gemini ever sees the data.</p></article>
+    <article class="card"><h3>Complete funnel</h3><p>Six steps from signup to core action, with user counts, conversion rates and step drop-off.</p></article>
+    <article class="card"><h3>Segments</h3><p>Activation broken down by platform, acquisition channel and plan.</p></article>
+    <article class="card"><h3>Feature and history context</h3><p>Feature adoption plus historical activation and retention for the full picture.</p></article>
+  </div>
+  <div class="funnel" aria-label="Funnel steps">
+    <div><b>01</b>Signup</div>
+    <div><b>02</b>Onboarding Started</div>
+    <div><b>03</b>Step 1 Completed</div>
+    <div><b>04</b>Step 2 Completed</div>
+    <div><b>05</b>Step 3 Completed</div>
+    <div><b>06</b>Core Action Completed</div>
+  </div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>The AI layer</h2>
+  <p class="muted">Gemini is never the source of truth for the KPI calculations. MetricLens computes numerical evidence first, then uses Gemini to interpret that evidence. That separation is the whole design.</p>
+  <div class="grid">
+    <article class="card"><h3>Evidence</h3><p>Calculated KPIs, funnel movement, segments, feature adoption and historical metrics.</p></article>
+    <article class="card"><h3>Hypotheses</h3><p>Possible explanations, clearly separated from observed evidence.</p></article>
+    <article class="card"><h3>Next step</h3><p>Product friction translated into one measurable next-step recommendation.</p></article>
+    <article class="card"><h3>Guardrails</h3><p>Primary and guardrail metrics keep every recommendation measurable.</p></article>
+  </div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>The automated report</h2>
+  <table>
+    <tr><th scope="col">Output</th><th scope="col">Purpose</th></tr>
+    <tr><td>Executive summary</td><td>Fast review of the main product signals</td></tr>
+    <tr><td>KPI + funnel tables</td><td>Inspect the numerical evidence</td></tr>
+    <tr><td>Segment + feature analysis</td><td>Locate meaningful differences</td></tr>
+    <tr><td>AI analysis</td><td>Interpret evidence and frame hypotheses</td></tr>
+    <tr><td>Next step + guardrails</td><td>Turn analysis into a testable action</td></tr>
+  </table>
+  <p class="muted" style="margin-top:20px;font-size:14.5px">About the data: the included portfolio dataset is synthetic, so the report demonstrates the workflow end to end. Comparisons are descriptive.</p>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>Stack</h2>
+  <div class="stack"><span class="pill">Google Apps Script</span><span class="pill">Google Sheets</span><span class="pill">Gemini API</span><span class="pill">Google Docs</span><span class="pill">Google Drive</span><span class="pill">Product Analytics</span><span class="pill">Funnel Analysis</span><span class="pill">Workflow Automation</span></div>
+  <div class="actions"><a class="btn primary" href="https://github.com/Santhosh1108/AI-Prod-Analytics-Agent" target="_blank" rel="noopener">View source on GitHub ↗</a><a class="btn" href="index.html">Back to portfolio</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Santhosh Bommasamudram · MetricLens case study · <a href="index.html" style="color:var(--muted);font-weight:600">Portfolio</a></div></footer>
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.1});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
